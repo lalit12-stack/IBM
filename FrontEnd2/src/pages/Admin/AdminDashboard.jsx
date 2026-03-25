@@ -4,12 +4,13 @@ import {
   FaEnvelope,
   FaChartLine,
   FaUserInjured,
-  FaUserDoctor,
   FaUsers,
   FaCalendarCheck,
   FaFileInvoice,
   FaHeadset,
 } from "react-icons/fa";
+
+import { FaUserDoctor } from "react-icons/fa6"; // ✅ FIX
 
 const AdminDashboard = () => {
   const logout = () => {
@@ -91,7 +92,6 @@ const AdminDashboard = () => {
 
         {/* MAIN CONTENT */}
         <main className="content">
-          {/* nested routes */}
           <Outlet />
         </main>
       </div>
